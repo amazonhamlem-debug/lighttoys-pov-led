@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+# Pillow (PIL)
+Pillow>=9.0.0
+
+# NumPy for array operations
+numpy>=1.21.0
+
+# For simulation (optional)
+matplotlib>=3.5.0
